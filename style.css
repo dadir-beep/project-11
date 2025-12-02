@@ -1,0 +1,153 @@
+nav {
+    /* display: flex; */
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3b2f2f;
+    position: fixed;
+    width: 100%;
+    z-index: 9999
+}
+
+ul {
+    font-size: 30px;
+    gap: 30px;
+    list-style: none;
+    text-transform: capitalize;
+}
+
+ul a {
+    text-decoration: none;
+    color: white;
+}
+
+.btn1 {
+    background-color: #f97316;
+    font-size: 30px;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn1:hover {
+    background-color: darkorange;
+}
+
+/* -------------END OF NAV-----------------------
+ 
+/* 
+  ------------------MENU---------------------- */
+
+.container {
+    background-color: #faf8f6;
+    height: 100%;
+}
+
+.menu-butn {
+    background-color: #1f2937;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 30px;
+}
+
+.menu-butn:hover {
+    background-color: rgba(0, 0, 0, 0.622);
+}
+
+.table-butn {
+    background-color: #f97316;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.table-butn:hover {
+    background-color: darkorange;
+}
+
+.icos-1 {
+    font-size: 30px;
+}
+
+.menu-img img {
+    height: 800px;
+    width: 550px;
+    border-radius: 20px;
+}
+
+
+/* --------------------------END OF MENU------------------------- */
+
+
+/* -----------------------------EVENTS---------------------- */
+.container-fluid{
+    border-color: transparent;
+}
+.events-first {
+    text-align: center;
+    background-color: #faf8f6;
+    padding: 60px 20px;
+}
+
+.events-first h1 {
+    font-size: 50px;
+    color: black;
+    font-weight: bold;
+}
+
+.events-first p {
+    font-size: 30px;
+    color: black;
+}
+
+.event-img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+
+}
+
+.event-relative {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+
+}
+
+.event-D {
+     position: absolute; 
+    right: 10%;
+    top: 14%; 
+    background: #121b26;
+    color: #fff;
+    font-weight: 700;
+    font-size: 20px;
+    padding: 10px 12px;
+    border-radius: 999px;
+    line-height: 1;
+
+}
+
+.event-text {
+    margin: 0;
+}
+
+.event-text h1 {
+    font-size: clamp(20px, 3vw, 40px);
+    font-weight: bold;
+}
+
+.event-text p {
+    font-size: clamp(14px, 2vw, 30px);
+}
+
+.event-text p {
+    font-size: 30px;
+}
+
+/* --------------------- END OF EVENTS---------------------- */
